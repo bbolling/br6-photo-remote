@@ -1,0 +1,4 @@
+# AODELAN firmware is not ours to redistribute
+*.bin
+*.zip
+__pycache__/
